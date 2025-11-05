@@ -1,0 +1,11 @@
+pandas==2.2.3
+numpy==2.2.2
+streamlit==1.41.1
+plotly==6.4.0
+scikit-learn==1.7.0
+joblib==1.5.1
+configparser==7.2.0
+xgboost==3.1.1
+lightgbm==4.6.0
+
+
